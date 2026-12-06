@@ -190,7 +190,7 @@ importers:
         version: 1.7.0
       '@tmcp/adapter-valibot':
         specifier: ^0.1.7
-        version: 0.1.7(tmcp@1.20.1)(valibot@1.5.0)
+        version: 0.1.7(tmcp@1.20.1)(valibot@1.6.0)
       '@tmcp/transport-stdio':
         specifier: ^0.5.1
         version: 0.5.2(tmcp@1.20.1)
@@ -202,7 +202,7 @@ importers:
         version: 1.20.1
       valibot:
         specifier: ^1.4.2
-        version: 1.5.0
+        version: 1.6.0
     devDependencies:
       '@changesets/cli':
         specifier: ^3.0.0
@@ -1399,8 +1399,8 @@ packages:
   uri-template-matcher@1.1.2:
     resolution: {integrity: sha512-uZc1h12jdO3m/R77SfTEOuo6VbMhgWznaawKpBjRGSJb7i91x5PgI37NQJtG+Cerxkk0yr1pylBY2qG1kQ+aEQ==}
 
-  valibot@1.5.0:
-    resolution: {integrity: sha512-nil6AkP2TChWL43Z5uJ6GTxX01CUA+g8LWUM+N/rB9NBbkUMaUsi9PUNzlUPgoKASgmx9f7eGOYpJ04/fSa6FQ==}
+  valibot@1.6.0:
+    resolution: {integrity: sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ==}
     peerDependencies:
       typescript: '>=5'
     peerDependenciesMeta:
@@ -1928,12 +1928,12 @@ snapshots:
     dependencies:
       '@testing-library/dom': 10.4.2
 
-  '@tmcp/adapter-valibot@0.1.7(tmcp@1.20.1)(valibot@1.5.0)':
+  '@tmcp/adapter-valibot@0.1.7(tmcp@1.20.1)(valibot@1.6.0)':
     dependencies:
       '@standard-schema/spec': 1.1.0
-      '@valibot/to-json-schema': 1.7.0(valibot@1.5.0)
+      '@valibot/to-json-schema': 1.7.0(valibot@1.6.0)
       tmcp: 1.20.1
-      valibot: 1.5.0
+      valibot: 1.6.0
 
   '@tmcp/session-manager@0.3.1(tmcp@1.20.1)':
     dependencies:
@@ -1991,9 +1991,9 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@valibot/to-json-schema@1.7.0(valibot@1.5.0)':
+  '@valibot/to-json-schema@1.7.0(valibot@1.6.0)':
     dependencies:
-      valibot: 1.5.0
+      valibot: 1.6.0
 
   '@vitest/browser-preview@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.11)(tsrs@7.1.0-beta.tsrs7)(yaml@2.9.1))(vitest@5.1.2)':
     dependencies:
@@ -2475,7 +2475,7 @@ snapshots:
       json-rpc-2.0: 1.7.1
       sqids: 0.3.0
       uri-template-matcher: 1.1.2
-      valibot: 1.5.0
+      valibot: 1.6.0
     transitivePeerDependencies:
       - typescript
 
@@ -2499,7 +2499,7 @@ snapshots:
 
   uri-template-matcher@1.1.2: {}
 
-  valibot@1.5.0: {}
+  valibot@1.6.0: {}
 
   vite-plus@1.9.0(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(yaml@2.9.1):
     dependencies:
