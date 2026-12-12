@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@earendil-works/pi-codemode':
-        specifier: 1.8.0
-        version: 1.8.0
+        specifier: 1.9.0
+        version: 1.9.0
       '@tmcp/adapter-valibot':
         specifier: ^0.1.7
         version: 0.1.7(tmcp@1.20.1)(valibot@1.6.0)
@@ -326,8 +326,8 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@earendil-works/pi-codemode@1.8.0':
-    resolution: {integrity: sha512-J7r96VwJZQfVwhLBGh/1aKbBVLsXluwM7ae/3Bx0FYOATq/dzydPcUGa8Fcev5Ew3foquddudSCGAWAQZkw6JA==}
+  '@earendil-works/pi-codemode@1.9.0':
+    resolution: {integrity: sha512-AWPuvCBXKFQvoQIYY0o+nx2/9F5vqveqeetRl9zqLYssIqZITs1YYLfBKXnYBTebp/pbHE/uCF78FbZoST9AQA==}
     engines: {node: '>=22.19.0'}
 
   '@emnapi/core@1.9.2':
@@ -1683,7 +1683,7 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.0
 
-  '@earendil-works/pi-codemode@1.8.0':
+  '@earendil-works/pi-codemode@1.9.0':
     dependencies:
       quickjs-wasi: 3.6.2
 
